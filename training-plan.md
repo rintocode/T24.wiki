@@ -1,5 +1,3 @@
-# Mathisi Digital - Plan 2021
-
 ## T24 core banking system
 * Navigation through classic
 * Navigation through browser Interface
